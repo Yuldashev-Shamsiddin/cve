@@ -13,9 +13,7 @@ technical references for the corresponding CVE requests.
 
 | # | Product | Type | Component | Severity |
 |---|---------|------|-----------|----------|
-| 1 | SourceCodester Basic Hotel Online Reservation System 1.0 | SQL Injection (unauth) | `admin/login.php` (username/password) | Critical (CVSS 9.8) |
-| 2 | SourceCodester Basic Hotel Online Reservation System 1.0 | SQL Injection (unauth) | `add_query_reserve.php` (guest fields) | Critical (CVSS 9.8) |
-| 3 | SourceCodester Basic Hotel Online Reservation System 1.0 | SQL Injection + Missing Auth (unauth) | `admin/delete_account.php` (`admin_id`) | Critical (CVSS 9.8) |
+| 1 | SourceCodester Basic Hotel Online Reservation System 1.0 | SQL Injection (unauth) | `add_query_reserve.php` (guest fields) | Critical (CVSS 9.8) |
 
 See the individual `.md` files in this repository for full details and reproduction steps.
 
