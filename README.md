@@ -13,7 +13,8 @@ technical references for the corresponding CVE requests.
 
 | # | Product | Type | Component | Severity |
 |---|---------|------|-----------|----------|
-| 1 | SourceCodester Basic Hotel Online Reservation System 1.0 | SQL Injection (unauth) | `add_query_reserve.php` (guest fields) | Critical (CVSS 9.8) |
+| 1 | Ponzu CMS (`ponzu-cms/ponzu`) | Unauthenticated admin account takeover — predictable password-recovery key (CWE-338/640) | `system/db/user.go` `SetRecoveryKey` + recovery handlers | Critical (CVSS 9.8) |
+| 2 | SourceCodester Basic Hotel Online Reservation System 1.0 | SQL Injection (unauth) | `add_query_reserve.php` (guest fields) | Critical (CVSS 9.8) |
 
 See the individual `.md` files in this repository for full details and reproduction steps.
 
